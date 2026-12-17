@@ -2,9 +2,12 @@ package com.devandrade.financemanagemei.main;
 
 import com.devandrade.financemanagemei.dominio.*;
 import com.devandrade.financemanagemei.exception.DominioInvalidoException;
+import com.devandrade.financemanagemei.exception.RelatorioException;
 import com.devandrade.financemanagemei.servico.ServicoContabilidade;
+import com.devandrade.financemanagemei.servico.GerenciadorArquivo;
 import com.devandrade.financemanagemei.util.StringUtil;
 
+import java.io.File;
 import java.time.LocalDate;
 import java.time.format.DateTimeParseException;
 import java.util.Scanner;
@@ -158,6 +161,13 @@ public class Main {
 
             System.out.println(empresaCadastrada);
             ServicoContabilidade.gerarRelatorioTributario(empresaCadastrada);
+
+            try {
+                File arquivo = GerenciadorArquivo.salvarRelatorio(empresaCadastrada);
+                System.out.println("Relatorio salvo com sucesso -> " + arquivo.getAbsolutePath());
+            } catch (RelatorioException | DominioInvalidoException e) {
+                System.out.println(e.getMessage());
+            }
         }
     }
 

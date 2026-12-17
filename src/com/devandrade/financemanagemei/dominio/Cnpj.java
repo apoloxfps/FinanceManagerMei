@@ -18,6 +18,10 @@ public final class Cnpj {
         this.cnpj = validarCnpj(cnpj);
     }
 
+    private static String limparCnpj(String cnpj) {
+        return cnpj.replaceAll("\\W", "");
+    }
+
     // TODO faltando equals e hashcode
     private static String validarCnpj(String cnpjInformado) {
         if (cnpjInformado == null) {
@@ -30,7 +34,7 @@ public final class Cnpj {
         if (!comparator.matches()) {
             throw new DominioInvalidoException("CNPJ Invalido, Tente Novamente");
         }
-        String cnpjLimpo = cnpjFormatado.replaceAll("\\W", "");
+        String cnpjLimpo = limparCnpj(cnpjFormatado);
         if (cnpjLimpo.matches(CARACTERES_IGUAIS)) {
             throw new DominioInvalidoException("CNPJ Invalido, digite um CNPJ valido");
         }
@@ -57,6 +61,10 @@ public final class Cnpj {
         } else {
             return 11 - resto;
         }
+    }
+
+    public String getCnpjLimpo() {
+        return limparCnpj(this.cnpj);
     }
 
     public String getCnpj() {

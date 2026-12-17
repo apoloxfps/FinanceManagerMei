@@ -1,0 +1,27 @@
+=== RELATÓRIO ===
+Data de Emissão: 17/12/2026 17:16:42
+Idade da Empresa: 31 anos e 2 meses
+Razão Social: BMW
+CNPJ: 00.882.430/0001-84
+Logradouro: RUA 3
+Número: 345
+Cidade: NEW YORK
+Bairro: MANHATTAN
+Imposto Simples Nacional: R$ 1.500,00
+Vencimento do Imposto: 20/01/2027
+Status do Imposto: Adimplente.
+Faturamentos Mensais: 
+Mês: 1 | Faturamento Pendente...
+Mês: 2 | Faturamento Pendente...
+Mês: 3 | Faturamento: R$ 30.000,00
+Mês: 4 | Faturamento: R$ 20.000,00
+Mês: 5 | Faturamento: R$ 50.000,00
+Mês: 6 | Faturamento: R$ 50.000,00
+Mês: 7 | Faturamento: R$ 10.000,00
+Mês: 8 | Faturamento: R$ 0,00
+Mês: 9 | Faturamento: R$ 0,00
+Mês: 10 | Faturamento: R$ 20.000,00
+Mês: 11 | Faturamento: R$ 30.000,00
+Mês: 12 | Faturamento: R$ 40.000,00
+Meses Informados: 10
+Faturamento Anual: R$ 250.000,00
